@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kalauni Parash | Home</title>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              primary: "#3B82F6",
+              accent: "#10B981",
+            },
+            animation: {
+              float: "float 6s ease-in-out infinite",
+            },
+            keyframes: {
+              float: {
+                "0%,100%": { transform: "translateY(0px)" },
+                "50%": { transform: "translateY(-15px)" },
+              },
+            },
+          },
+        },
+      };
+    </script>
+  </head>
+
+  <body class="bg-gray-900 text-white">
+    <!-- ================= HEADER ================= -->
+    <header class="fixed w-full bg-gray-900 border-b border-gray-800 z-50">
+      <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+        <h1 class="text-2xl font-bold text-primary">Kalauni Parash</h1>
+        <nav class="space-x-6 hidden md:block">
+          <a href="#home" class="hover:text-primary">Home</a>
+          <a href="#about" class="hover:text-primary">About</a>
+          <a href="#skills" class="hover:text-primary">Skills</a>
+          <a href="#learning" class="hover:text-primary">Learning</a>
+          <a href="#experience" class="hover:text-primary">Experience</a>
+          <a href="#contact" class="hover:text-primary">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <!-- ================= HERO ================= -->
+    <section id="home" class="min-h-screen flex items-center pt-24 bg-gray-900">
+      <div class="container mx-auto px-6">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+          <div class="space-y-6">
+            <h2 class="text-3xl lg:text-4xl font-bold">
+              こんにちは、私は
+              <span class="text-primary">カラウニ パラシュ</span>です。
+            </h2>
+            <p class="text-gray-300 text-lg">
+              現在、日本経済大学で経済・ビジネスを中心に学びながら、
+              コンピュータ基礎（Word・Excel・PowerPoint）も習得しています。
+              学習意欲と継続力を強みとしています。
+            </p>
+          </div>
+
+          <div class="relative flex justify-center">
+            <div
+              class="w-72 h-72 lg:w-80 lg:h-80 rounded-full
+                     bg-gradient-to-br from-blue-500 to-emerald-400
+                     flex items-center justify-center animate-float"
+            >
+              <img
+                src="P_k.jpg"
+                alt="Kalauni Parash Photo"
+                class="w-[90%] h-[90%] rounded-full object-cover border-4 border-gray-900"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= ABOUT ================= -->
+    <section id="about" class="py-20 bg-gray-800">
+      <div class="container mx-auto px-6">
+        <h2 class="text-3xl font-bold text-center mb-12">About Me</h2>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+          <div class="flex justify-center">
+            <div
+              class="w-64 h-80 rounded-xl overflow-hidden shadow-lg animate-float"
+            >
+              <img
+                src="parash.jpg"
+                alt="About Kalauni Parash"
+                class="w-full h-full object-cover object-top"
+              />
+            </div>
+          </div>
+
+          <div>
+            <p class="text-gray-300 leading-relaxed">
+              私は現在、日本経済大学に在学し、
+              経済・マーケティング・経営を学んでいます。
+              また、Word・Excel・PowerPointなどの
+              基本操作も身につけています。<br /><br />
+
+              課題やグループワークを通して、
+              情報整理や計画的に作業を進める力を養ってきました。
+              責任感を持ち、最後までやり切る姿勢を大切にしています。
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SKILLS ================= -->
+    <section id="skills" class="py-20 bg-gray-800">
+      <div class="container mx-auto px-6">
+        <h2 class="text-3xl font-bold text-center mb-12">Skills</h2>
+
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+          <div class="bg-gray-900 p-6 rounded-lg shadow-lg">
+            Word（文書作成）
+          </div>
+          <div class="bg-gray-900 p-6 rounded-lg shadow-lg">
+            Excel（表作成・基本関数）
+          </div>
+          <div class="bg-gray-900 p-6 rounded-lg shadow-lg">
+            PowerPoint（資料作成）
+          </div>
+          <div class="bg-gray-900 p-6 rounded-lg shadow-lg">
+            普通自動車運転免許（取得済）
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= LEARNING ================= -->
+    <section id="learning" class="py-20 bg-gray-900">
+      <div class="container mx-auto px-6">
+        <h2 class="text-3xl font-bold text-center mb-12">Learning</h2>
+
+        <div
+          class="max-w-4xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-8 text-center"
+        >
+          <div class="bg-gray-800 p-6 rounded-lg shadow-lg">
+            <h3 class="text-lg font-semibold mb-2 text-primary">
+              Web Basics
+            </h3>
+            <p class="text-gray-300 text-sm">
+              HTML / CSS の基礎を学習中
+            </p>
+          </div>
+
+          <div class="bg-gray-800 p-6 rounded-lg shadow-lg">
+            <h3 class="text-lg font-semibold mb-2 text-primary">
+              Office Skills
+            </h3>
+            <p class="text-gray-300 text-sm">
+              Excel（関数・表作成）を継続学習
+            </p>
+          </div>
+
+          <div class="bg-gray-800 p-6 rounded-lg shadow-lg">
+            <h3 class="text-lg font-semibold mb-2 text-primary">
+              Business Knowledge
+            </h3>
+            <p class="text-gray-300 text-sm">
+              経済・マーケティングの基礎理解
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= EXPERIENCE ================= -->
+    <section id="experience" class="py-20">
+      <div class="container mx-auto px-6">
+        <h2 class="text-3xl font-bold text-center mb-12">Experience</h2>
+
+        <div
+          class="max-w-5xl mx-auto bg-gray-800 p-8 rounded-lg
+                 grid grid-cols-1 md:grid-cols-3 gap-8 items-center"
+        >
+          <div class="flex justify-center">
+            <div
+              class="w-64 h-80 rounded-xl overflow-hidden shadow-lg animate-float"
+            >
+              <img
+                src="kalauni.jpg"
+                alt="Kalauni Parash Experience"
+                class="w-full h-full object-cover object-top"
+              />
+            </div>
+          </div>
+
+          <div class="md:col-span-2">
+            <h3 class="text-2xl font-semibold mb-2">
+              University Experience
+            </h3>
+            <p class="text-primary font-semibold mb-4">
+              Japan University of Economics
+            </p>
+            <p class="text-gray-300 leading-relaxed">
+            大学での授業およびグループワークを通して、
+            資料作成やプレゼンテーションの経験を積んできました。
+            Word・Excel・PowerPointを活用し、
+            情報を正確かつ分かりやすく整理・共有する力を身につけました。<br /><br />
+
+            また、期限を厳守する姿勢や、
+            チーム内で円滑に協力しながら課題を進める重要性を学びました。
+            これらの経験を活かし、実務においても責任を持って業務に取り組みたいと考えています。
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CONTACT ================= -->
+    <section id="contact" class="py-20 bg-gray-800">
+      <div class="container mx-auto px-6 text-center">
+        <h2 class="text-3xl font-bold mb-4">Contact</h2>
+        <p class="text-gray-300">Phone: 090-0000-0000</p>
+        <p class="text-gray-300">Email: parashkalaunu@email.com</p>
+        <p class="text-gray-300">Location: Japan</p>
+      </div>
+    </section>
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="bg-gray-900 py-6 text-center">
+      <p class="text-gray-400">© 2025 Kalauni Parash</p>
+    </footer>
+  </body>
+</html>
